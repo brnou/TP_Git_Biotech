@@ -1,0 +1,6 @@
+Git est un outil de versionnage qui permet de suivre les modifications d’un projet. 
+Il est utile pour éviter de perdre son travail et pour collaborer avec d’autres développeurs. 
+Dans ce TP, j’ai appris à créer un dépôt GitHub et à le cloner dans Google Colab. 
+J’ai aussi appris à ajouter des fichiers, faire des commits et envoyer mes modifications vers GitHub. 
+Git permet d’organiser un projet de façon propre et professionnelle. 
+Ce TP m’a permis de comprendre la logique de base du versionnage.
